@@ -1,4 +1,6 @@
-# HI 🌏 IM Renan Silva 
+
+
+# HI,I'M" Renan Silva 🌏
 
 👔 **Junior Developer in training | learning Programming Logic**
 
@@ -9,22 +11,22 @@
  ---
 
 
-## 🌐 where to find me
+## 🌐 WHERE TO FIND ME
 [![GitHub](https://img.shields.io/badge/GitHub-RenandaSilva--DEV-181717?style=for-the-badge&logo=github)](https://github.com/RenandaSilva-DEV)
 [![Instagram](https://img.shields.io/badge/Instagram-sillvar__Rs-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/Sillvar_Rs)
 
 ---
 
-## 🎓 what I'm Learnig
+## 🎓 WHAT I'M LEARNING
 
-- 🧩 Logica de programação 
-- 🎨 Criação de pagina com HTML. CSS. JAVA SCRIPT
-- ⚡ interatividade com BANCO DE DADOS
-- 🔏 primeiros passos com JAVA SCRIPT
-- 🧠 Exercício com INDEX. CSS. SCRIPT. PHP
+- 🧩 Programming logic
+- 🎨 Building web pages with HTML, CSS,  JAVASCRIPT
+- ⚡ Making pages interactive with JAVASCRIPT
+- 🔏 First steps with  databases
+- 🧠 practicing with PHP and Python
 
 
-## 📚  tech stack (Learning)
+## 📚  TECH STACK (Learning)
 
 ### Frontend
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -46,4 +48,3 @@
 
 🌱 Looking of my first opportunity as a developer
 <br>🤝 Open to learning, collaborating and sharing  ideas 
-
