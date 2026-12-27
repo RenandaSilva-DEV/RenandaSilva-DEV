@@ -1,6 +1,4 @@
-
-
-# HI, I'M Renan Silva 🌏
+# HI,I'M" Renan Silva 🌏
 
 👔 **Junior Developer in training | learning Programming Logic**
 
@@ -14,6 +12,9 @@
 ## 🌐 WHERE TO FIND ME
 [![GitHub](https://img.shields.io/badge/GitHub-RenandaSilva--DEV-181717?style=for-the-badge&logo=github)](https://github.com/RenandaSilva-DEV)
 [![Instagram](https://img.shields.io/badge/Instagram-sillvar__Rs-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/Sillvar_Rs)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Renan_Silva-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/renan-silva-17a402287/)
+[![Gmail](https://img.shields.io/badge/Gmail-Contact_me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:renandasilvadecarvalho@gmail.com)
+
 
 ---
 
@@ -48,3 +49,4 @@
 
 🌱 Looking of my first opportunity as a developer
 <br>🤝 Open to learning, collaborating and sharing  ideas 
+
