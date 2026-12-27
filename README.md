@@ -1,4 +1,4 @@
-# HI, I'M" Renan Silva 🌏
+# HI, I'M Renan Silva 🌏
 
 👔 **Junior Developer in training | learning Programming Logic**
 
@@ -39,14 +39,14 @@
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-
-## 🚀 MY Philosphy
+ ## 🚀 My Philosophy
+ 
 
 >_"One step at a time: make mistakes, learn and try again._
 >_Every line of code brings me  closer to my goal."_
 
 ---
 
-🌱 Looking of my first opportunity as a developer
+🌱 Looking for my first opportunity as a developer
 <br>🤝 Open to learning, collaborating and sharing  ideas 
 
